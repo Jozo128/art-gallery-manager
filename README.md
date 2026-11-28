@@ -39,4 +39,4 @@ C++ command line program to manage an art collection.
 
 ## Preview
 
-<img width="547" height="232" alt="Start screen" src="https://github.com/user-attachments/assets/18d9637c-ad75-40cb-a7a4-66de73b49e3e" />
+<img width="547" height="232" alt="Start screen" src="https://github.com/user-attachments/assets/27445e35-e531-45cb-91d1-458c8d0be8fc" />
